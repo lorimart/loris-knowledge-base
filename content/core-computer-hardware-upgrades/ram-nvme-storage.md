@@ -1,5 +1,6 @@
 ---
 title: RAM & NVMe Storage
+date: 2026-11-19
 ---
 # RAM & NVMe Storage
 
