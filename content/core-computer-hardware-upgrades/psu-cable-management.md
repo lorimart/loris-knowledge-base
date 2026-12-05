@@ -1,5 +1,6 @@
 ---
 title: PSU (Power Supply) & Cable Management
+date: 2026-11-19
 ---
 # PSU & Cable Management
 
