@@ -1,5 +1,6 @@
 ---
 title: PC Cooling & Airflow
+date: 2026-11-23
 ---
 # Cooling
 
