@@ -1,5 +1,6 @@
 ---
 title: About Me
+date: 2026-10-29
 tags:
   - about
 description: All about Lori!
