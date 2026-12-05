@@ -1,6 +1,6 @@
 ---
 title: GPU (Graphics Card) Guide
-date: 11/19/2026
+date: 2026-11-19
 ---
 # GPU (Graphics Card)
 
