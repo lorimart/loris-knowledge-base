@@ -12,7 +12,7 @@ This site is a personal knowledge base dedicated to my favorite hobby of over 25
 - [[screens-accessories-setup/index|Screens, Accessories & Setups]]
 - [[pc-software-system-setup/index|PC Software & System Setup]]
 - [[game-performance-tweaks/index|Game Performance & Tweaks]]
-- [[culture-communities/index|Culture & Communities]]
+- [[culture-and-communities/index|Culture & Communities]]
 
 
 ## Editing pages
