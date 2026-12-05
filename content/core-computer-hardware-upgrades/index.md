@@ -1,6 +1,6 @@
 ---
 title: Core Computer Hardware & Upgrades
-date: 11/19/2026
+date: 2026-11-19
 ---
 # Core Computer Hardware & Upgrades
 
