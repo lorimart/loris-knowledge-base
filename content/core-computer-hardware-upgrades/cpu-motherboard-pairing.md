@@ -1,6 +1,6 @@
 ---
 title: CPU & Motherboard Pairing
-date: 11/23/2026
+date: 2026-11-23
 ---
 # CPU & Motherboard Pairing
 
