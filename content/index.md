@@ -1,5 +1,6 @@
 ---
 title: The Hitchhiker's Guide to Gaming
+date: 2026-11-19
 ---
 ## The Hitchhiker's Guide to Gaming
 
