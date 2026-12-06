@@ -9,7 +9,7 @@ The graphics card (GPU) renders every frame, shadow, and texture on screen. Upgr
 ## Resolution & VRAM Targets
 Your monitor's resolution dictates how much Video RAM (VRAM) you need to prevent texture stutters. **1080p** runs well on **8GB to 12GB of VRAM**, though your [[cpu-motherboard-pairing|CPU and motherboard]] also work hard at this resolution. **1440p** is the modern sweet spot, needing **12GB to 16GB of VRAM** for sharp visuals and high frame rates. **4K gaming** demands **16GB or more** so high-resolution textures never spill into slower system memory.
 
-Upscaling features like **NVIDIA DLSS** and **AMD FSR** render games at a lower internal resolution and sharpen them back up, giving you major frame rate gains with minimal visual loss.
+[[upscaling-and-frame-generation|Upscaling features]] like **NVIDIA DLSS** and **AMD FSR** render games at a lower internal resolution and sharpen them back up, giving you major frame rate gains with minimal visual loss.
 
 ## Physical Clearance & Support
 Modern GPUs often exceed 330mm in length and take up **2.5 to 3.5 expansion slots** in thickness. Always check your case's maximum GPU clearance, especially if you mount a front radiator for [[pc-cooling-airflow|cooling]]. Because heavy coolers can droop and stress the motherboard's PCIe slot, place an adjustable anti-sag stand under the outer corner.
