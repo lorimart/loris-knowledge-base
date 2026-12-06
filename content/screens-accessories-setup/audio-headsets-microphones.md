@@ -1,6 +1,6 @@
 ---
 title: Gaming Audio, Headsets & Microphones
-date: 0026-12-05
+date: 2026-12-05
 ---
 # Gaming Audio, Headsets & Microphones
 
