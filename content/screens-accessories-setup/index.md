@@ -10,7 +10,7 @@ Whether you are upgrading one piece at a time or budgeting for an entire battle 
 
 ## What's Inside This Section
 
-* **[[monitors-mounts-cables|Gaming Monitors, Mounts & Cables]] : How to choose the right resolution, refresh rate, and panel type (IPS, VA, OLED), plus planning dual-monitor arms and connection cables.
+* **[[monitors-mounts-cables|Gaming Monitors, Mounts & Cables]]** : How to choose the right resolution, refresh rate, and panel type (IPS, VA, OLED), plus planning dual-monitor arms and connection cables.
 * **[[keyboards-mice-controllers|Keyboards, Mice & Controllers]]** :Choosing keyboard form factors, switch types, mouse shapes for FPS vs. MMO games, and controllers for relaxed sessions.
 * **[[audio-headsets-microphones|Gaming Audio, Headsets & Microphones]]** : Weighing all-in-one wireless headsets against studio headphones and dedicated USB mics.
 * **[[desk-ergonomics-cable-management|Desk Sizing, Ergonomics & Cable Management]]** : Planning desk depth, avoiding uncomfortable "gamer" chair traps, and budgeting for clean cable organization.
