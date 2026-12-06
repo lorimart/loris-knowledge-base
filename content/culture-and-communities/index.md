@@ -10,8 +10,8 @@ Whether you are setting up voice chat for co-op nights, browsing streams to see 
 
 ## What's Inside This Section
 
-* **[[communities|Discord, Streaming & Gaming Communities]]** — How Discord and Twitch connect PC gamers, tips for finding welcoming guilds or co-op groups, and basic voice chat etiquette.
-* **[[online-etiquette-gaming-culture|Online Etiquette & Co-op Gaming Culture]]** — Navigating live-service multiplayer versus cozy single-player games, smart Steam sale habits, and keeping gaming stress-free.
+* **[[communities|Discord, Streaming & Gaming Communities]]** : How Discord and Twitch connect PC gamers, tips for finding welcoming guilds or co-op groups, and basic voice chat etiquette.
+* **[[online-etiquette-gaming-culture|Online Etiquette & Co-op Gaming Culture]]** : Navigating live-service multiplayer versus cozy single-player games, smart Steam sale habits, and keeping gaming stress-free.
 
 ## Related Categories
 
