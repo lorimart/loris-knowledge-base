@@ -15,5 +15,5 @@ For DDR5 gaming builds, **32GB (2x16GB)** at **6000MT/s** with **CL30 or CL32** 
 ## NVMe Generations & Storage Tiering
 A quality **PCIe Gen4 NVMe SSD** (~7,000 MB/s) loads games nearly identically to a much pricier Gen5 drive, making Gen4 the best value for gaming. Place your primary drive in the **top M.2 slot** closest to the processor so it uses direct CPU lanes rather than slower chipset lanes, and remember to peel the protective plastic film off your motherboard's M.2 heatsink pad before screwing it down.
 
-If your budget allows, split your storage across two drives: put Windows and everyday apps on a **1TB primary SSD** and dedicate a separate **2TB or 4TB SSD** to your games so a future Windows reset never wipes your game library.
+If your budget allows, split your storage across two drives: put Windows and everyday apps on a **1TB primary SSD** and dedicate a separate **2TB or 4TB SSD** to your games so a future Windows reset never wipes your [[game-launchers-subscriptions|game library]].
 
